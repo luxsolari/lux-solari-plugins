@@ -1,5 +1,13 @@
 # Journal
 
+## 2026-12-30 — follow Three Axes 1.8.0
+
+- User asked for 1.8.0 to reach every marketplace that carries it. Bound this claude source to three-axes-framework-v1.8.0 at f13b1b2ebe107fb3632934e906b0bef0718e3b87.
+- The generic synchronizer correctly refused the release because hooks changed. This catalog ships no adapter, so only the pinned tag and commit move; the hooks are the released framework's own.
+- Verified locally: catalog and synchronization tests and the offline binding check.
+- Open at entry creation: merge only after the framework tag and release are published and this branch's CI passes. No collection release or tag is created.
+- Files: maintenance/three-axes; .claude-plugin/marketplace.json; tests/test_release_sync.py; CHANGELOG.md; JOURNAL.md.
+
 ## 2026-10-26 — advance reviewed marketplace source to published 1.7.3
 
 - Both editions are published as 1.7.3. Advance this claude source binding to immutable open three-axes-framework-v1.7.3 at b73c4c495ac87454c6544a11f34f152f151ea6b5; retain host identity, unrelated plugins, collection versions and historical provenance.

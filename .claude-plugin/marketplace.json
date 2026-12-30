@@ -28,8 +28,8 @@
       "source": {
         "source": "github",
         "repo": "luxsolari/three-axes-framework",
-        "ref": "three-axes-framework-v1.7.3",
-        "sha": "b73c4c495ac87454c6544a11f34f152f151ea6b5"
+        "ref": "three-axes-framework-v1.8.0",
+        "sha": "f13b1b2ebe107fb3632934e906b0bef0718e3b87"
       }
     },
     {
